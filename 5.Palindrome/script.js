@@ -1,4 +1,4 @@
-let word = "BOB" ;
+let word = "lal" ;
 
 const CheckPalindrome = (word)=>{
 

@@ -7,6 +7,8 @@ function square (n){
 
 }
 
-const square2 = square(n); // square2 = 4
+const square2 = square(n); // square2 = 2*2 = 4
 
-const square4 = square(4); // square * 4 // 4*4 = 16
+const square4 = square(4); // square4 // 4*4 = 16
+
+console.log(square2);
